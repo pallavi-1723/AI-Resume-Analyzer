@@ -91,7 +91,6 @@ if uploaded_file is not None:
         st.error("🔴 Needs Improvement ⭐")
     
     # Resume Statistics
-    # ==========================
 
     st.subheader("📈 Resume Statistics")
 
@@ -135,7 +134,6 @@ if uploaded_file is not None:
         st.write(item)
         
     # Generate Report
-    # ==========================
 
     report = f"""
     =========================================
@@ -173,6 +171,6 @@ if uploaded_file is not None:
         file_name="ATS_Report.txt",
         mime="text/plain"
     )
-        
+ 
     st.write("---")
     st.caption("🚀 Developed by Pallavi Kumari | AI Resume Analyzer | 2026")
