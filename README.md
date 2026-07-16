@@ -1,6 +1,6 @@
 # 📄 AI Resume Analyzer
 
-<!-- Live Demo Link will be added after deployment -->
+🌐 Live Demo: https://your-app-name.streamlit.app
 
 An AI-inspired Resume Analyzer built using **Python** and **Streamlit** that analyzes PDF resumes, extracts key information, detects technical skills, calculates an ATS score, provides resume feedback, and generates a downloadable ATS report.
 
