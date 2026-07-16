@@ -95,17 +95,30 @@ streamlit run app.py
 
 ## 📷 Application Preview
 
-> Add screenshots of your application here after deployment.
+## 📷 Application Preview
 
-Example:
+### 🏠 Home Page
+![Home](images/home.jpg)
 
-```
-Home Page
-ATS Score
-Detected Skills
-Resume Feedback
-Download Report
-```
+---
+
+### 📊 ATS Score
+![ATS](images/ats.jpg)
+
+---
+
+### 💼 Detected Skills
+![Skills](images/skills.jpg)
+
+---
+
+### 📋 Resume Feedback
+![Feedback](images/feedback.jpg)
+
+---
+
+### 📥 Download Report
+![Report](images/report.jpg)
 
 ---
 
