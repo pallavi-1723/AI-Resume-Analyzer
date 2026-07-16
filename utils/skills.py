@@ -1,3 +1,5 @@
+import re
+
 SKILLS = [
     "Python",
     "Java",
@@ -24,14 +26,15 @@ SKILLS = [
     "Django"
 ]
 
-
 def extract_skills(text):
     detected = []
 
     text = text.lower()
 
     for skill in SKILLS:
-        if skill.lower() in text:
+        pattern = r"\b" + re.escape(skill.lower()) + r"\b"
+
+        if re.search(pattern, text):
             detected.append(skill)
 
     return detected
